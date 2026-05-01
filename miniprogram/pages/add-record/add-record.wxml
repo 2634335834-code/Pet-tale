@@ -1,0 +1,55 @@
+<view class="container">
+  <view class="form">
+    <view class="form-item">
+      <text class="label">日期</text>
+      <picker mode="date" value="{{date}}" bindchange="onDateChange">
+        <view class="picker">{{date}}</view>
+      </picker>
+    </view>
+
+    <!-- 健康记录表单 -->
+    <block wx:if="{{type === 'health'}}">
+      <view class="form-item">
+        <text class="label">体重 (kg)</text>
+        <input class="input" type="digit" placeholder="请输入体重" value="{{weight}}" bindinput="onInput" data-field="weight" />
+      </view>
+
+      <view class="form-item">
+        <text class="label">饮食情况</text>
+        <textarea class="textarea" placeholder="今天吃了什么" value="{{diet}}" bindinput="onInput" data-field="diet" />
+      </view>
+
+      <view class="form-item">
+        <text class="label">排便情况</text>
+        <textarea class="textarea" placeholder="排便是否正常" value="{{stool}}" bindinput="onInput" data-field="stool" />
+      </view>
+
+      <view class="form-item">
+        <text class="label">体检情况</text>
+        <textarea class="textarea" placeholder="体检结果或备注" value="{{exam}}" bindinput="onInput" data-field="exam" />
+      </view>
+
+      <view class="form-item">
+        <text class="label">备注</text>
+        <textarea class="textarea" placeholder="其他备注" value="{{notes}}" bindinput="onInput" data-field="notes" />
+      </view>
+    </block>
+
+    <!-- 打卡记录表单 -->
+    <block wx:else>
+      <view class="form-item">
+        <text class="label">打卡类型</text>
+        <view class="type-tag">{{type === 'walk' ? '遛弯' : type === 'feed' ? '喂饭' : '洗澡'}}</view>
+      </view>
+
+      <view class="form-item">
+        <text class="label">备注</text>
+        <textarea class="textarea" placeholder="添加备注（可选）" value="{{note}}" bindinput="onInput" data-field="note" />
+      </view>
+    </block>
+
+    <button class="btn-primary submit-btn" bindtap="onSubmit" disabled="{{submitting}}">
+      {{submitting ? '添加中...' : '添加记录'}}
+    </button>
+  </view>
+</view>

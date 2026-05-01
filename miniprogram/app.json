@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/pets/pets",
+    "pages/pet-detail/pet-detail",
+    "pages/add-pet/add-pet",
+    "pages/add-record/add-record"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#FF6B6B",
+    "navigationBarTitleText": "毛孩子日记",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F5F5F5"
+  },
+  "cloud": true,
+  "sitemapLocation": "sitemap.json"
+}

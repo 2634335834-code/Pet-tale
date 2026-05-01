@@ -1,0 +1,162 @@
+.loading {
+  text-align: center;
+  padding: 100rpx 0;
+  color: #999;
+}
+
+.pet-header {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+
+.pet-avatar-placeholder {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 50%;
+  margin-right: 30rpx;
+  background: #FFE8E8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56rpx;
+}
+
+.pet-info {
+  flex: 1;
+}
+
+.pet-name {
+  font-size: 40rpx;
+  font-weight: bold;
+  display: block;
+}
+
+.pet-breed {
+  font-size: 28rpx;
+  color: #666;
+  display: block;
+  margin-top: 10rpx;
+}
+
+.pet-date {
+  font-size: 26rpx;
+  color: #999;
+  display: block;
+  margin-top: 10rpx;
+}
+
+.tabs {
+  display: flex;
+  background: #fff;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 24rpx 0;
+  font-size: 28rpx;
+  color: #666;
+}
+
+.tab.active {
+  color: #FF6B6B;
+  font-weight: bold;
+  border-bottom: 4rpx solid #FF6B6B;
+}
+
+.tab-content {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.label {
+  color: #999;
+}
+
+.value {
+  color: #333;
+}
+
+.add-btn {
+  margin-bottom: 20rpx;
+}
+
+.empty {
+  text-align: center;
+  padding: 60rpx 0;
+  color: #999;
+}
+
+.record-card {
+  background: #f8f8f8;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin-bottom: 16rpx;
+}
+
+.record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.record-date {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.record-type {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #FF6B6B;
+}
+
+.record-delete {
+  font-size: 24rpx;
+  color: #ff4444;
+}
+
+.record-body {
+  font-size: 26rpx;
+  color: #666;
+}
+
+.record-body text {
+  display: block;
+  margin-bottom: 8rpx;
+}
+
+.checkin-actions {
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 20rpx;
+}
+
+.btn-checkin {
+  flex: 1;
+  background: #FF6B6B;
+  color: #fff;
+  border-radius: 12rpx;
+  padding: 16rpx 0;
+  font-size: 28rpx;
+  border: none;
+}
+
+.btn-checkin::after {
+  border: none;
+}

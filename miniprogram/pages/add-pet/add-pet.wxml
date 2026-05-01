@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="form">
+    <view class="form-item">
+      <text class="label">宠物名字 *</text>
+      <input class="input" placeholder="请输入宠物名字" value="{{name}}" bindinput="onInput" data-field="name" />
+    </view>
+
+    <view class="form-item">
+      <text class="label">品种</text>
+      <input class="input" placeholder="请输入品种" value="{{breed}}" bindinput="onInput" data-field="breed" />
+    </view>
+
+    <view class="form-item">
+      <text class="label">生日</text>
+      <picker mode="date" value="{{birthday}}" bindchange="onDateChange" data-field="birthday">
+        <view class="picker">{{birthday || '请选择生日'}}</view>
+      </picker>
+    </view>
+
+    <view class="form-item">
+      <text class="label">到家日</text>
+      <picker mode="date" value="{{homeDate}}" bindchange="onDateChange" data-field="homeDate">
+        <view class="picker">{{homeDate || '请选择到家日'}}</view>
+      </picker>
+    </view>
+
+    <button class="btn-primary submit-btn" bindtap="onSubmit" disabled="{{submitting}}">
+      {{submitting ? '添加中...' : '添加宠物'}}
+    </button>
+  </view>
+</view>
